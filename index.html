@@ -1,0 +1,119 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>krassovitski.com — Lenny Krassovitski | CV</title><style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--bg:#111216;--text:#f4f6fd;--sub:#a6afbf;--line:#292c35;--blue:#94baff;--ink:209,222,248}
+
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 "Avenir Next",Avenir,"Segoe UI",Arial,sans-serif}
+footer{padding:24px 6%;font-size:15px;color:var(--sub)}
+p{color:var(--sub)}
+.hero{position:relative;isolation:isolate;display:flex;align-items:center;min-height:clamp(570px,83svh,880px);padding:70px 6%}
+canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+h1,h2,h3{font-family:Baskerville,"Iowan Old Style",Georgia,serif;overflow-wrap:anywhere;text-wrap:balance;font-weight:400;letter-spacing:-.035em;line-height:1.08;margin:0}
+.name{color:var(--blue);font-size:20px;letter-spacing:-.03em;margin-bottom:22px}
+h1{font-size:clamp(42px,5.9vw,102px)}
+h1 span:last-child{font-style:italic;color:#b5ceff}
+.experience{display:grid;grid-template-columns:40% 1fr}
+@media(max-width:780px){.experience{display:block}}
+.hero p{font-size:18px;max-width:min(39vw,460px);margin:24px 0 0}
+section,footer{border-top:1px solid var(--line)}
+section{padding:72px 6%}
+article{display:grid;grid-template-columns:40% 1fr}
+h2{font-size:clamp(32px,3.55vw,62px)}
+p{max-width:740px;margin:0;font-size:17px}
+p+p{margin-top:16px}
+article{border-top:1px solid var(--line);padding:32px 0}
+#areas h2{margin-bottom:42px}
+h3{padding-right:18px;font-size:clamp(26px,2.4vw,40px);letter-spacing:-.02em;hyphens:auto}
+
+@media(max-width:780px){
+
+.hero{padding:60px 6% 76vw;min-height:0}.hero p{max-width:95%;font-size:17px;margin:20px 0 26px}
+h1{font-size:12vw}
+article{display:block}section{padding:42px 6%}h2,h3{margin-bottom:20px}#areas h2{margin-bottom:28px}}
+@media print{footer,canvas{display:none}body{--text:black;--sub:#333;--bg:white;--line:#ddd}.hero,section,article,.experience{display:block;padding:12px 0;min-height:0}.hero p{max-width:none;margin:10px 0}h1{font-size:36px}h1 span:last-child{color:inherit}h2,h3,#areas h2{font-size:20px;margin:5px 0}p,.hero p{font-size:13px}article{break-inside:avoid}}
+
+header{display:flex;align-items:center;justify-content:space-between;padding:0 6%;height:66px;border-bottom:1px solid var(--line)}
+header .name{margin:0;color:var(--text);font-size:clamp(16px,4vw,20px)}
+.languages{display:flex;align-items:center;color:#596070}
+button{font-weight:500;font-family:inherit;font-size:14px;letter-spacing:.04em;border:0;background:none;color:var(--sub);cursor:pointer;min-width:44px;height:44px}
+button[aria-pressed=true],button:hover{color:var(--blue)}
+button:focus-visible{outline:2px solid var(--blue)}
+h1 span{display:block}
+@media print{.languages{display:none}header{padding:0;height:40px}}
+.portrait{position:absolute;z-index:-1;pointer-events:none;right:1%;top:50%;transform:translateY(-50%);width:50%;height:100%;object-fit:contain;mix-blend-mode:screen;mask-image:radial-gradient(ellipse closest-side,#000 73%,transparent 100%)}
+@media(max-width:780px){.hero{padding:94vw 6% 48px}.portrait{width:96%;height:94vw;right:2%;top:0;transform:none}.hero p:last-child{margin-bottom:0}}
+@media print{.portrait{display:none}}
+</style>
+<body>
+<header><div class="name">Lenny Krassovitski</div>
+<div class="languages" role="group" aria-label="Language">
+<button lang="en" aria-label="English" aria-pressed="true">EN</button><span aria-hidden="true">/</span><button lang="de" aria-label="Deutsch" aria-pressed="false">DE</button>
+</div></header>
+<main><div class="hero"><canvas aria-hidden="true"></canvas><img class="portrait" src="lenny.png" alt="Lenny Krassovitski" fetchpriority="high"><div>
+<h1><span>In IT since </span><span>the late 1990s</span></h1>
+<p>I missed Gen Z by a couple of decades. Probably for the best. I’m Gen X, and my favourite part of a project is still the day someone starts using what we built.</p>
+<p>I try new AI models as they come out. The good ones earn a place in my daily work, helping me spot gaps in requirements, write code and turn a sketch into a working prototype.</p></div></div>
+<section class="experience"><h2>Experience</h2><div>
+<p>I started out writing code. Then I got curious about who was asking for it and why. That took me into business analysis and eventually into operations. Along the way, I worked on projects for Swisscom, General Electric and SNCF.</p>
+<p>Today, with 25 years in software development and operations behind me, I run day-to-day operations for several companies. I’m responsible for turning plans into results, including the legal and compliance work that makes those results last.</p></div></section>
+<section id="areas"><h2>Areas of expertise</h2>
+<article><h3><span>Blockchain</span></h3><p>When a Solana validator earns less than it did last week, I want to know where the difference went. I run validators, work on staking and DeFi products, and dig into the numbers behind each epoch’s rewards.</p></article>
+<article><h3><span>E-commerce</span></h3><p>One item left in the warehouse. Two people click “Buy” on different marketplaces. I connect shops, marketplaces and inventory systems so they agree on who gets the last one and what happens if the order is cancelled.</p></article>
+<article><h3><span>R&amp;D</span></h3><p>I like ideas that fit on a napkin. The next step is a small prototype that tests the riskiest assumption. Sometimes the most useful result is finding out in two days what we can skip building for six months.</p></article>
+<article><h3><span>Monitoring</span></h3><p>My favourite alert is the one that gives me time to fix a problem before a customer notices. I use metrics and logs to trace a slow request through the application, the server and the network.</p></article>
+</section></main>
+<footer>krassovitski.com</footer>
+<script>
+const fields=[...document.querySelectorAll('main span,main p,main h2')]
+const translations={
+ en:fields.map(el=>el.textContent),
+ de:[
+  "Seit Ende der ",
+  "1990er in der IT",
+  "Für die Generation Z bin ich ein paar Jahrzehnte zu früh dran. Vielleicht ganz gut so. Ich gehöre zur Generation X und freue mich bei jedem Projekt am meisten auf den Tag, an dem jemand mit unserer Lösung tatsächlich arbeitet.",
+  "Neue KI-Modelle probiere ich aus, sobald sie erscheinen. Was sich bewährt, bleibt im Werkzeugkasten. Mit KI finde ich Lücken in Anforderungen, schreibe Code und mache aus einer Skizze einen funktionierenden Prototyp.",
+  "Berufserfahrung",
+  "Angefangen habe ich mit dem Programmieren. Irgendwann wollte ich wissen, wer die Software eigentlich braucht und wofür. So kam ich zur Business-Analyse und später ins operative Management. Zu meinen Stationen gehörten Projekte für Swisscom, General Electric und die SNCF.",
+  "Heute bringe ich 25 Jahre Erfahrung in der Softwareentwicklung und im operativen Management mit. In mehreren Unternehmen verantworte ich das Tagesgeschäft und sorge dafür, dass wir unsere Pläne umsetzen. Dazu gehören auch Rechtsfragen und Compliance.",
+  "Schwerpunkte",
+  "Blockchain",
+  "Wenn ein Solana-Validator weniger einbringt als in der Vorwoche, möchte ich wissen, woran es liegt. Ich betreibe Validatoren, arbeite an Staking- und DeFi-Produkten und analysiere die Erträge jeder einzelnen Epoche.",
+  "E-Commerce",
+  "Noch ein Stück auf Lager. Auf zwei Marktplätzen klickt gleichzeitig jemand auf „Kaufen“. Ich verbinde Shops, Marktplätze und Warenwirtschaft so, dass klar ist, wer das letzte Stück bekommt und was bei einer Stornierung passiert.",
+  "Forschung und Entwicklung",
+  "Ich mag Ideen, die auf einen Bierdeckel passen. Mit einem kleinen Prototyp prüfe ich zuerst die gewagteste Annahme. Manchmal reichen zwei Tage, um herauszufinden, dass man sich ein halbes Jahr Entwicklung sparen kann.",
+  "Monitoring",
+  "Am liebsten ist mir eine Warnung, die mir genug Zeit lässt, ein Problem zu beheben, bevor es ein Kunde bemerkt. Mit Messwerten und Logs gehe ich der Frage nach, wo eine Anfrage Zeit verliert. Liegt es an der Anwendung, am Server oder am Netzwerk?"
+]}
+const buttons=document.querySelectorAll('header button')
+function selectLanguage(lang){
+ document.documentElement.lang=lang
+ document.title='krassovitski.com — Lenny Krassovitski | '+(lang==='de'?'Lebenslauf':'CV')
+ document.querySelector('.languages').ariaLabel=lang==='de'?'Sprache':'Language'
+ fields.forEach((el,i)=>el.textContent=translations[lang][i])
+ buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.lang===lang)))
+}
+let language=navigator.language.startsWith('de')?'de':'en'
+try{const saved=localStorage.getItem('lk.cv.lang');if(saved==='en'||saved==='de')language=saved}catch{}
+selectLanguage(language)
+buttons.forEach(b=>b.onclick=()=>{
+ selectLanguage(b.lang)
+ try{localStorage.setItem('lk.cv.lang',b.lang)}catch{}
+})
+</script>
+<script>
+const canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d')
+function draw(){
+ const w=canvas.clientWidth,h=canvas.clientHeight,d=Math.min(devicePixelRatio,2),mobile=w<=780
+ canvas.width=w*d;canvas.height=h*d;ctx.scale(d,d)
+ let seed=73
+ const rand=()=>((seed=seed*16807%2147483647)/2147483647)
+ const ink=getComputedStyle(document.body).getPropertyValue('--ink')
+ ctx.fillStyle='rgb('+ink+')'
+ for(let y=0;y<h;y+=4)for(let x=0;x<w;x+=4){
+ let k=mobile?Math.max(0,1-(h-y)/w):x/w
+ ctx.globalAlpha=rand()**3*(.035+.31*k)*(.65+.35*Math.sin(x*.022+y*.039+3*Math.sin(x*.009)))
+ ctx.fillRect(x+rand(),y+rand(),1.45,1.8)}
+
+}
+new ResizeObserver(draw).observe(canvas)
+</script></body></html>
