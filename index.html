@@ -16,8 +16,8 @@ button:hover,.linkedin:hover{color:white;background:#b62336}
 canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1;mask-image:linear-gradient(90deg,transparent,#000 50%,#000 85%,transparent)}
 .portrait{grid-column:2;grid-row:1;width:100%;aspect-ratio:1;object-fit:contain;mix-blend-mode:screen;mask-image:radial-gradient(ellipse closest-side,#000 73%,transparent 100%)}
 .hero>div{grid-column:1;grid-row:1}
-h1{font-size:min(5.65vw,75px);letter-spacing:-.065em}
-h1 span{display:block}
+h1{font-size:min(9.25vw,123px);letter-spacing:-.065em;white-space:nowrap;line-height:1.04}
+:lang(de) h1{font-size:min(10.3vw,137px)}
 h1 span:last-child{color:#c33444}
 p{margin:0;color:var(--sub)}
 p+p{margin-top:16px}
@@ -37,13 +37,14 @@ footer{justify-content:center;padding:28px 0;color:var(--sub);font-size:15px}
 body{width:min(89%,590px)}
 .hero{display:flex;flex-direction:column;padding:12px 0 42px;text-align:center}
 .portrait{width:min(82%,340px)}
-h1{font-size:min(11.6vw,64px)}
+h1{font-size:min(19vw,125px)}
+:lang(de) h1{font-size:min(21vw,139px)}
 .hero p,.linkedin{margin-inline:auto}
 .experience,article{grid-template-columns:1fr;gap:16px}
 section{padding:38px 0}
 #areas h2{margin-bottom:24px}
 }
-@media print{footer,canvas,.portrait,.languages{display:none}body{--text:black;--sub:#333;--bg:white;--line:#ddd;font-size:13px}.hero,section,article,.experience{display:block;padding:10px 0;text-align:left}h1{font-size:32px}h2,h3,#areas h2{font-size:19px;margin:6px 0}article{break-inside:avoid}.hero p{max-width:none;margin:8px 0}.linkedin{color:black;background:none;font-size:15px;margin:6px 0;padding:0}}
+@media print{footer,canvas,.portrait,.languages{display:none}body{--text:black;--sub:#333;--bg:white;--line:#ddd;font-size:13px}.hero,section,article,.experience{display:block;padding:10px 0;text-align:left}h1,:lang(de) h1{font-size:32px}h2,h3,#areas h2{font-size:19px;margin:6px 0}article{break-inside:avoid}.hero p{max-width:none;margin:8px 0}.linkedin{color:black;background:none;font-size:15px;margin:6px 0;padding:0}}
 
 .art{display:block;width:min(100%,360px);height:auto;margin:0 auto 24px}
 .experience{grid-template-rows:auto 1fr;row-gap:24px;align-items:start}
